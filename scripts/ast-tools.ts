@@ -6,6 +6,7 @@ import type {
 	MethodSignature,
 	Node,
 	PropertySignature,
+	SourceFile,
 	StringLiteral,
 } from 'ts-morph'
 import { fix as eslintFix } from '@kitschpatrol/eslint-config'
@@ -111,9 +112,9 @@ export function getAllLibraryComponentNames(): string[] {
 	)
 }
 
-const sourceFileCache = new Map<string, Node>()
+const sourceFileCache = new Map<string, SourceFile>()
 
-function getOrCreateSourceFile(filePath: string): Node {
+function getOrCreateSourceFile(filePath: string): SourceFile {
 	let sourceFile = sourceFileCache.get(filePath)
 	if (!sourceFile) {
 		sourceFile = new Project().addSourceFileAtPath(filePath)
@@ -159,7 +160,15 @@ export function getExportedJs(indexPath: string): Array<{ name: string; path: st
  * @see https://tsquery-playground.firebaseapp.com
  * @see https://astexplorer.net/
  */
-export function queryTree<T extends Node>(node: Node, tsqueryString: string): T[] {
+/**
+ * Structural stand-in for a ts-morph `Node`. ts-morph builds its node classes
+ * from mixins, so passing a `SourceFile` or `StringLiteral` where the `Node`
+ * class is expected trips `ts/no-unsafe-class-instance-assignment`, even though
+ * they are real ts-morph nodes.
+ */
+export type QueryableNode = Pick<Node, 'compilerNode'>
+
+export function queryTree<T extends Node>(node: QueryableNode, tsqueryString: string): T[] {
 	// TODO type issues...
 	return tsquery(node.compilerNode as unknown as string, tsqueryString).map(
 		// eslint-disable-next-line ts/no-explicit-any, ts/no-unsafe-call, ts/no-unsafe-member-access
@@ -183,7 +192,7 @@ export type PropNode = MethodSignature | PropertySignature
  *   argument criteria, or an empty array if none are found
  */
 export function getProp(
-	source: Node | string,
+	source: QueryableNode | string,
 	propertyName: string,
 	include: 'all' | 'commented' | 'uncommented' = 'all',
 ): PropNode | undefined {
@@ -202,14 +211,14 @@ export function getProp(
  *   argument criteria, or an empty array if none are found
  */
 export function getProps(
-	source: Node | string,
+	source: QueryableNode | string,
 	include: 'all' | 'commented' | 'uncommented' = 'all',
 ): PropNode[] {
 	return getPropsInternal(source, include)
 }
 
 function getPropsInternal(
-	source: Node | string,
+	source: QueryableNode | string,
 	include: 'all' | 'commented' | 'uncommented' = 'all',
 	propertyName?: string,
 ): PropNode[] {

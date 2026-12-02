@@ -8,6 +8,13 @@ import checkCloudflareCompatibility from './integrations/check-cloudflare-compat
 import saveVersionJson from './integrations/save-version-json'
 import { componentMenu } from './src/utils/config-helpers'
 
+// Building link items outside the sidebar's contextual type avoids a `ts/no-deprecated` false
+// positive: Starlight's sidebar item union includes a string shorthand, so `link` keys resolve to
+// the deprecated `String.prototype.link`
+function sidebarLink(label: string, link: string) {
+	return { label, link }
+}
+
 // https://astro.build/config
 export default defineConfig({
 	base: '/svelte-tweakpane-ui',
@@ -47,40 +54,16 @@ export default defineConfig({
 			// 	light: './src/assets/svelte-tweakpane-ui-logo-light.svg'
 			// },
 			sidebar: [
-				{
-					label: 'Overview',
-					link: '/docs',
-				},
-				{
-					label: 'Getting Started',
-					link: '/docs/getting-started',
-				},
-				{
-					label: 'Features',
-					link: '/docs/features',
-				},
-				{
-					label: 'Plugins',
-					link: '/docs/plugins',
-				},
-				{
-					label: 'Themes',
-					link: '/docs/themes',
-				},
-				{
-					label: 'Utilities',
-					link: '/docs/utilities',
-				},
+				sidebarLink('Overview', '/docs'),
+				sidebarLink('Getting Started', '/docs/getting-started'),
+				sidebarLink('Features', '/docs/features'),
+				sidebarLink('Plugins', '/docs/plugins'),
+				sidebarLink('Themes', '/docs/themes'),
+				sidebarLink('Utilities', '/docs/utilities'),
 				// eslint-disable-next-line ts/no-unsafe-assignment
 				...componentMenu(),
-				{
-					label: 'Changelog',
-					link: '/docs/changelog',
-				},
-				{
-					label: 'Acknowledgments',
-					link: '/docs/acknowledgments',
-				},
+				sidebarLink('Changelog', '/docs/changelog'),
+				sidebarLink('Acknowledgments', '/docs/acknowledgments'),
 			],
 			social: [
 				{
@@ -97,6 +80,8 @@ export default defineConfig({
 		checkCloudflareCompatibility(),
 	],
 	outDir: './dist/svelte-tweakpane-ui',
+	// Starlight 0.43 stopped forcing the `where` strategy; keep it to preserve existing style specificity
+	scopedStyleStrategy: 'where',
 	server: {
 		open: true,
 	},
