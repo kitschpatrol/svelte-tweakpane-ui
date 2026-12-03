@@ -14,6 +14,8 @@
 
 The site deploys to [kitschpatrol.com/svelte-tweakpane-ui](https://kitschpatrol.com/svelte-tweakpane-ui) via Cloudflare Workers at the end of `pnpm release`. To deploy between releases, run `pnpm build` and then `pnpm docs-deploy` from the repository root.
 
+The build writes a Cloudflare [`_headers`](https://developers.cloudflare.com/workers/static-assets/headers/) file to `dist` so that browsers cache the content-hashed files in `_astro` for a year without revalidating them. Everything else keeps Cloudflare's default of revalidating on every request.
+
 ## Generated content
 
 Some of the site's content is generated at build time and gitignored. Run `pnpm build` from the repository root before `pnpm docs-dev` or `pnpm docs-deploy`.
