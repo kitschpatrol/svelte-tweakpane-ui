@@ -37,7 +37,7 @@ jobs:
 
       - name: Release
         id: release
-        uses: kitschpatrol/github-action-release@13b1829f4e449586eb63ed614e0429a684cb291c # v3.0.3
+        uses: kitschpatrol/github-action-release@8e3f2eff8eb694dabe87c452e1a8b8eddd407c47 # v3.0.5
         with:
           token: ${{ secrets.PERSONAL_ACCESS_TOKEN || secrets.GITHUB_TOKEN }}
           draft: false
