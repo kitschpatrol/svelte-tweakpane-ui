@@ -1,6 +1,6 @@
 {
 	"name": "svelte-tweakpane-ui",
-	"version": "1.6.4",
+	"version": "1.7.0-preview.6",
 	"description": "Svelte component library wrapping UI elements from Tweakpane, plus some additional functionality for convenience and flexibility.",
 	"keywords": [
 		"components",
@@ -203,7 +203,7 @@
 		"kit-preview": "vite preview",
 		"lint": "pnpm build && ksc lint --skip repo",
 		"prepare": "svelte-kit sync",
-		"release": "pnpm build && bumpp --commit 'Release: %s' --all --execute 'chagent --root-changelog package --skip-package docs' && pnpm publish --otp $(op item get npm --otp) --ignore-scripts && pnpm docs-deploy",
+		"release": "pnpm build && bumpp --preid preview --commit 'Release: %s' --all --execute 'chagent --root-changelog package --skip-package docs' && pnpm publish --otp $(op item get npm --otp) --ignore-scripts --tag preview",
 		"rewrap": "rewrap -i --column 100 `find src \\( -name '*.svelte' -o -name '*.ts'  -o -name '*.html' \\) -type f | grep -v src/examples`",
 		"test": "pnpm run --sequential /^test:/",
 		"test:integration": "playwright test"

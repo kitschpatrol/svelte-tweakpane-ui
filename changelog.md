@@ -7,6 +7,36 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
 
+## [1.7.0-preview.6] - 2026-12-03
+
+### Added
+
+- Add an optional `description` prop to Button, Binding, Blade, and controls built on them. Show a themed tooltip on hover and expose the description to assistive technology on focus.
+- Add `description` to Pane, Folder, and TabPage. Show the tooltip from the title bar or tab button and expose the description to assistive technology. Pane descriptions require a title.
+- Configure description tooltips through theme keys or CSS custom properties, including the hover delay, fade durations, maximum width, and optional label hint.
+
+### Changed
+
+- Fit description tooltips to their longest rendered line after balancing the text, and refit them when the text, styles, or available space changes.
+- Use CSS `zoom` so pane contents and tooltips scale together. Use the rendered height to keep scaled draggable panes within the viewport.
+- **Breaking:** **Breaking:** Ignore a `Pane` scale of `0`, which previously hid the pane.
+
+### Fixed
+
+- Honor explicit theme values even when they match the defaults, and clear standard theme overrides omitted from a replacement theme.
+- Keep Element descriptions working after embedded content replaces the blade’s children, preventing an `InvalidStateError` when the tooltip opens.
+
+### Documentation
+
+- Add runnable examples for a Slider description and for customizing tooltips through a pane theme.
+- Clarify how to set the width of a scaled inline pane.
+
+### Maintenance
+
+- Generate license acknowledgments for the library and documentation site before Astro sync, and validate the JSON when pnpm emits warnings.
+- Add browser regression tests for description accessibility, interaction, layout, and control replacement, and run Playwright against a dedicated Vite server.
+- Publish prereleases under the npm `preview` tag and make documentation deployment a separate step for those releases.
+
 ## [1.6.4] - 2026-12-03
 
 ### Removed
@@ -41,6 +71,37 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 - Expand Playwright coverage for prerendered layouts at desktop and mobile widths, including custom themes and the cost of placeholder styles after hydration.
 - Add a regression test that verifies WaveformMonitor draws Bézier curves when requested.
 
+## [1.7.0-preview.5] - 2026-11-02
+
+### Added
+
+- Add an optional `description` prop to Button, Binding, Blade, and controls built on them. Show a themed tooltip on hover and expose the description to assistive technology on focus.
+- Add `description` to Pane, Folder, and TabPage. Show the tooltip from the title bar or tab button and expose the description to assistive technology. Pane descriptions require a title.
+- Configure description tooltips through theme keys or CSS custom properties, including the hover delay, fade durations, maximum width, and optional label hint.
+
+### Changed
+
+- Fit description tooltips to their longest rendered line after balancing the text, and refit them when the text, styles, or available space changes.
+- Use CSS `zoom` so pane contents and tooltips scale together. Use the rendered height to keep scaled draggable panes within the viewport.
+- **Breaking:** **Breaking:** Ignore a `Pane` scale of `0`, which previously hid the pane.
+
+### Fixed
+
+- Honor explicit theme values even when they match the defaults, and clear standard theme overrides omitted from a replacement theme.
+- Keep Element descriptions working after embedded content replaces the blade’s children, preventing an `InvalidStateError` when the tooltip opens.
+
+### Documentation
+
+- Add runnable examples for a Slider description and for customizing tooltips through a pane theme.
+- Clarify how to set the width of a scaled inline pane.
+- Preserve surrounding component documentation when regenerating source links.
+
+### Maintenance
+
+- Generate license acknowledgments for the library and documentation site before Astro sync, and validate the JSON when pnpm emits warnings.
+- Add browser regression tests for description accessibility, interaction, layout, and control replacement, and run Playwright against a dedicated Vite server.
+- Configure the release command to use the `preview` prerelease identifier and npm tag, and remove explicit npm token injection.
+
 ## [1.6.3] - 2026-11-02
 
 ### Documentation
@@ -68,6 +129,37 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 - Migrate internal imports to package subpaths and validate packaged output for unresolved aliases.
 - Update fast-equals, packaging and contributor tools, and adjust Svelte packaging configuration for version 3.
 
+## [1.7.0-preview.4] - 2026-10-07
+
+### Added
+
+- Add an optional `description` prop to Button, Binding, Blade, and controls built on them. Show a themed tooltip on hover and expose the description to assistive technology on focus.
+- Add `description` to Pane, Folder, and TabPage. Show the tooltip from the title bar or tab button and expose the description to assistive technology. Pane descriptions require a title.
+- Configure description tooltips through theme keys or CSS custom properties, including the hover delay, fade durations, maximum width, and optional label hint.
+
+### Changed
+
+- Fit description tooltips to their longest rendered line after balancing the text, and refit them when the text, styles, or available space changes.
+- Use CSS `zoom` so pane contents and tooltips scale together. Use the rendered height to keep scaled draggable panes within the viewport.
+- **Breaking:** **Breaking:** Ignore a `Pane` scale of `0`, which previously hid the pane.
+
+### Fixed
+
+- Honor explicit theme values even when they match the defaults, and clear standard theme overrides omitted from a replacement theme.
+- Keep Element descriptions working after embedded content replaces the blade’s children, preventing an `InvalidStateError` when the tooltip opens.
+
+### Documentation
+
+- Add runnable examples for a Slider description and for customizing tooltips through a pane theme.
+- Clarify how to set the width of a scaled inline pane.
+- Preserve surrounding component documentation when regenerating source links.
+
+### Maintenance
+
+- Generate license acknowledgments for the library and documentation site before Astro sync, and validate the JSON when pnpm emits warnings.
+- Add browser regression tests for description accessibility, interaction, layout, and control replacement, and run Playwright against a dedicated Vite server.
+- Configure the release command to use the `preview` prerelease identifier and npm tag, and remove explicit npm token injection.
+
 ## [1.6.1] - 2026-10-07
 
 ### Fixed
@@ -79,6 +171,60 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 - Refresh runtime dependencies, including ColorPlus 0.7.
 - Update contributor tooling for pnpm 12, refine compatibility overrides, and pin workflow actions.
 - Add scheduled dependency-update automation.
+
+## [1.7.0-preview.3] - 2026-09-28
+
+### Fixed
+
+- Keep Element descriptions working after embedded content replaces the blade’s children, preventing an `InvalidStateError` when the tooltip opens.
+
+## [1.7.0-preview.2] - 2026-09-20
+
+### Added
+
+- Add `description` to Pane, Folder, and TabPage. Show the tooltip from the title bar or tab button and expose the description to assistive technology. Pane descriptions require a title.
+
+### Changed
+
+- Fit description tooltips to their longest rendered line after balancing the text, and refit them when the text, styles, or available space changes.
+
+### Documentation
+
+- Add runnable examples for a Slider description and for setting tooltip timing, width, and label hints through a pane theme.
+
+### Maintenance
+
+- Generate license acknowledgments for the library and documentation site before Astro sync, and validate the JSON when pnpm emits warnings.
+- Add browser tests for container descriptions and tooltip sizing, and run Playwright against a dedicated Vite server to avoid conflicts with other projects.
+
+## [1.7.0-preview.1] - 2026-09-08
+
+### Added
+
+- Add an optional `description` prop to Button, Binding, Blade, and controls built on them. Show a themed tooltip on hover and expose the description to assistive technology on focus.
+- Configure description tooltips through theme keys or CSS custom properties, including the hover delay, fade durations, maximum width, and optional label hint.
+
+### Changed
+
+- Use CSS `zoom` so pane contents and tooltips scale together. Use the rendered height to keep scaled draggable panes within the viewport.
+- **Breaking:** **Breaking:** Ignore a `Pane` scale of `0`, which previously hid the pane.
+
+### Fixed
+
+- Honor explicit theme values even when they match the defaults, and clear standard theme overrides omitted from a replacement theme.
+
+### Documentation
+
+- Clarify how to set the width of a scaled inline pane.
+- Preserve surrounding component documentation when regenerating source links.
+
+### Maintenance
+
+- Add browser regression tests for tooltip accessibility, hover and dismissal, viewport positioning, pane scaling, and control replacement.
+- Update `fast-equals` and the ColorPlus plugin.
+- Move contributor tooling to pnpm 12 and refresh shared-config, Playwright, and bumpp.
+- Rename the deep cleanup command to `pnpm clean-deep`.
+- Configure the release command to use the `preview` prerelease identifier and npm tag, and remove explicit npm token injection.
 
 ## [1.6.0] - 2026-09-03
 
@@ -657,3 +803,9 @@ Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschp
 [1.6.2]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.1...v1.6.2
 [1.6.3]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.2...v1.6.3
 [1.6.4]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.3...v1.6.4
+[1.7.0-preview.1]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.0...v1.7.0-preview.1
+[1.7.0-preview.2]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.7.0-preview.1...v1.7.0-preview.2
+[1.7.0-preview.3]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.7.0-preview.2...v1.7.0-preview.3
+[1.7.0-preview.4]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.1...v1.7.0-preview.4
+[1.7.0-preview.5]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.3...v1.7.0-preview.5
+[1.7.0-preview.6]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.4...v1.7.0-preview.6
