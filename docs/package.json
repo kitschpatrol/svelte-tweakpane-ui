@@ -28,7 +28,7 @@
 		"@astrojs/check": "^0.9.12",
 		"@astrojs/starlight": "^0.43.2",
 		"@astrojs/svelte": "^9.1.6",
-		"astro": "^7.4.13",
+		"astro": "^7.4.14",
 		"astro-html-kit": "^0.6.1",
 		"canvas": "^3.2.3",
 		"github-slugger": "^2.0.0",
@@ -40,6 +40,6 @@
 		"svelte": "^5.59.2",
 		"svelte-check": "^4.7.9",
 		"svelte-tweakpane-ui": "link:..",
-		"wrangler": "^4.169.1"
+		"wrangler": "^4.170.0"
 	}
 }
