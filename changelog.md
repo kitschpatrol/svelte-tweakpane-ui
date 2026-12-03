@@ -5,7 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+Entries are drafted with LLM assistance via [Chagent](https://github.com/kitschpatrol/chagent).
+
+## [1.6.4] - 2026-12-03
+
+### Removed
+
+- **Breaking:** Remove the `getValueOrFallback` named export from `svelte-tweakpane-ui/ThemeUtils.js`.
+- **Breaking:** Remove the `fillWith` named export from `svelte-tweakpane-ui/Utils.js`.
 
 ### Fixed
 
@@ -16,10 +23,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Accept negative y values typed into the CubicBezier text field instead of resetting the curve.
 - Show a custom File `invalidExtensionMessage` as plain text instead of rendering it as HTML.
 - Load an image dropped onto Image from another document, such as an iframe, popup window, or shadow root, from its URL instead of clearing the value.
+- Reduce layout shift during hydration by matching server-rendered placeholders to inline pane layouts, including custom theme sizes, nested folders and tabs, and multi-row controls. Skip redundant pane placeholders inside fixed and draggable panes.
+
+### Documentation
+
+- Add a project changelog and update the README’s contribution and tooling guidance.
+- Correct the documented default for WaveformMonitor’s `lineStyle` to `linear`.
 
 ### Maintenance
 
 - Remove explicit npm token injection from the release command.
+- Refresh the Tweakpane plugin forks, switch their runtime and type imports to `/lite`, and update ColorPlus, `fast-copy`, and `fast-equals`.
+- Generate the changelog with chagent during `pnpm release` and refresh the GitHub release and release-notes actions.
+- Add `pnpm docs-deploy` and run it after publishing the npm package.
+- Refresh pnpm, shared-config, Playwright, Svelte development tooling, and glob. Adapt lint and build scripts to the updated tools and refresh the CI, dependency-update, and repository metadata workflows.
+- Keep the component source-link generator from overwriting content after an existing source link.
+- Expand Playwright coverage for prerendered layouts at desktop and mobile widths, including custom themes and the cost of placeholder styles after hydration.
+- Add a regression test that verifies WaveformMonitor draws Bézier curves when requested.
 
 ## [1.6.3] - 2026-11-02
 
@@ -590,7 +610,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Set up library packaging, declaration documentation, example generation, linting, type checks, and documentation deployment.
 
-[Unreleased]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.3...HEAD
 [1.0.0]: https://github.com/kitschpatrol/svelte-tweakpane-ui/releases/tag/v1.0.0
 [1.0.1]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.0.0...v1.0.1
 [1.0.2]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.0.1...v1.0.2
@@ -637,3 +656,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 [1.6.1]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.0...v1.6.1
 [1.6.2]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.1...v1.6.2
 [1.6.3]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.2...v1.6.3
+[1.6.4]: https://github.com/kitschpatrol/svelte-tweakpane-ui/compare/v1.6.3...v1.6.4
