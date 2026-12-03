@@ -5,6 +5,7 @@ import starlight from '@astrojs/starlight'
 import svelte from '@astrojs/svelte'
 import { defineConfig } from 'astro/config'
 import checkCloudflareCompatibility from './integrations/check-cloudflare-compatibility'
+import saveCloudflareHeaders from './integrations/save-cloudflare-headers'
 import saveVersionJson from './integrations/save-version-json'
 import { componentMenu } from './src/utils/config-helpers'
 
@@ -77,6 +78,7 @@ export default defineConfig({
 		}),
 		svelte({}),
 		saveVersionJson(),
+		saveCloudflareHeaders(),
 		checkCloudflareCompatibility(),
 	],
 	outDir: './dist/svelte-tweakpane-ui',
