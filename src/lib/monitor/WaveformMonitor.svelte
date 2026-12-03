@@ -3,22 +3,12 @@
 </script>
 
 <script lang="ts">
-	import type { WaveformStyles as WaveformMonitorLineStyle } from '@kitschpatrol/tweakpane-plugin-waveform/dist/types/view/waveform.js'
-	import type { GenericMonitorOptions } from '#lib/internal/GenericMonitor.svelte'
+	import type { WaveformMonitorParams as WaveformMonitorOptions } from '@kitschpatrol/tweakpane-plugin-waveform/lite'
 	import type { ComponentProps } from 'svelte'
-	import * as pluginModule from '@kitschpatrol/tweakpane-plugin-waveform'
+	import * as pluginModule from '@kitschpatrol/tweakpane-plugin-waveform/lite'
 	import ClsPad from '#lib/internal/ClsPad.svelte'
 	import GenericMonitor from '#lib/internal/GenericMonitor.svelte'
-	import { fillWith } from '#lib/utils.js'
 	import { BROWSER } from 'esm-env'
-
-	// Direct prop import is wrapped in some extra stuff we don't want import type { WaveformProps }
-	// from 'tweakpane-plugin-waveform/dist/types/view/waveform.js';
-	type WaveformMonitorOptions = GenericMonitorOptions & {
-		min?: number
-		max?: number
-		lineStyle?: WaveformMonitorLineStyle
-	}
 
 	type $$Props = Omit<
 		ComponentProps<GenericMonitor<WaveformMonitorValue, WaveformMonitorOptions>>,
@@ -45,7 +35,7 @@
 		/**
 		 * Line style.
 		 *
-		 * @default `'linear''`
+		 * @default `'linear'`
 		 */
 		lineStyle?: 'bezier' | 'linear'
 	}
@@ -59,10 +49,10 @@
 	let options: WaveformMonitorOptions
 
 	$: options = {
-		lineStyle,
 		max,
 		min,
 		readonly: true,
+		style: lineStyle,
 		view: 'waveform',
 	}
 </script>
@@ -104,5 +94,5 @@ Note that _Svelte Tweakpane UI_ embeds a functionally identical [fork](https://g
 
 <GenericMonitor {options} plugin={pluginModule} {value} {...$$restProps} />
 {#if !BROWSER}
-	<ClsPad keysAdd={fillWith('containerUnitSize', 2)} theme={$$props.theme} />
+	<ClsPad theme={$$props.theme} unitSize={2} />
 {/if}

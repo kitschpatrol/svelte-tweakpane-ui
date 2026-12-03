@@ -344,15 +344,6 @@ function expandVariableKey(name: string): string {
 	throw new Error(`Unknown CSS theme map variable key: "${name}"`)
 }
 
-/**
- * Used during SSR to calculate metrics Returns CSS string.
- */
-export function getValueOrFallback(theme: Theme | undefined, key: keyof ThemeKeys): string {
-	return theme?.[key] === undefined
-		? stringToCssValue(standard[key])!
-		: stringToCssValue(theme[key])!
-}
-
 export function applyTheme(element: HTMLElement, theme: Theme | undefined) {
 	for (const k of Object.keys(standard)) {
 		if (theme !== undefined && Object.hasOwn(theme, k)) {

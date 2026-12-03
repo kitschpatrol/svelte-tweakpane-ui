@@ -1,6 +1,5 @@
 <script context="module" lang="ts">
-	import type { EulerOrder } from '@kitschpatrol/tweakpane-plugin-rotation/dist/types/EulerOrder.js'
-	import type { EulerUnit } from '@kitschpatrol/tweakpane-plugin-rotation/dist/types/EulerUnit.js'
+	import type { EulerOrder, EulerUnit } from '@kitschpatrol/tweakpane-plugin-rotation/lite'
 	import type { PointDimensionParams } from '@tweakpane/core'
 	import type { Simplify, ValueChangeEvent } from '#lib/utils.js'
 
@@ -21,10 +20,10 @@
 </script>
 
 <script lang="ts">
-	import type { RotationInputPluginEulerParams as RotationEulerOptionsInternal } from '@kitschpatrol/tweakpane-plugin-rotation/dist/types/RotationInputPluginEulerParams'
+	import type { RotationInputPluginEulerParams as RotationEulerOptionsInternal } from '@kitschpatrol/tweakpane-plugin-rotation/lite'
 	import type { Point3dObject } from '@tweakpane/core/dist/input-binding/point-3d/model/point-3d.js'
 	import type { ComponentProps } from 'svelte' // Note name collision with options params
-	import * as pluginModule from '@kitschpatrol/tweakpane-plugin-rotation'
+	import * as pluginModule from '@kitschpatrol/tweakpane-plugin-rotation/lite'
 	import ClsPad from '#lib/internal/ClsPad.svelte'
 	import GenericInputFolding from '#lib/internal/GenericInputFolding.svelte'
 	import { BROWSER } from 'esm-env'
@@ -256,16 +255,15 @@ Note that _Svelte Tweakpane UI_ embeds a functionally identical [fork](https://g
 	on:change
 	{...$$restProps}
 />
-{#if !BROWSER && expanded === true && $$props.picker === 'inline'}
-	{#if $$props.label !== undefined}
-		<ClsPad
-			keysAdd={['bladeValueWidth']}
-			keysSubtract={[`containerUnitSize`]}
-			theme={$$props.theme}
-		/>
-	{:else}
-		<!-- Without a label, the grid takes the full width of the control -->
-		<!-- TODO remove magic number -->
-		<div style:aspect-ratio="1" style:width="calc(100% - 28px)"></div>
+{#if !BROWSER}
+	{#if expanded === true && $$props.picker === 'inline'}
+		{#if $$props.label !== undefined}
+			<!-- One unit spacing, then a square as wide as the value column less an indent of one unit
+				plus 4px -->
+			<ClsPad pixels={-4} theme={$$props.theme} unitSize={-1} unitSpacing={1} valueWidth={1} />
+		{:else}
+			<!-- Without a label, the value column spans the blade -->
+			<ClsPad bladeWidth={1} pixels={-4} theme={$$props.theme} unitSize={-1} unitSpacing={1} />
+		{/if}
 	{/if}
 {/if}

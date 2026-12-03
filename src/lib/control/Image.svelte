@@ -9,12 +9,11 @@
 	// TODO CLS prerendering slightly broken because component has fractional heights
 	// TODO minor issues with internal vs. external event count
 
-	import type { PluginInputParams as ImageOptions } from '@kitschpatrol/tweakpane-plugin-image/dist/types/plugin.d.ts'
+	import type { PluginInputParams as ImageOptions } from '@kitschpatrol/tweakpane-plugin-image/lite'
 	import type { ComponentProps } from 'svelte'
-	import * as pluginModule from '@kitschpatrol/tweakpane-plugin-image'
+	import * as pluginModule from '@kitschpatrol/tweakpane-plugin-image/lite'
 	import ClsPad from '#lib/internal/ClsPad.svelte'
 	import GenericInput from '#lib/internal/GenericInput.svelte'
-	import { fillWith } from '#lib/utils.js'
 	import { BROWSER } from 'esm-env'
 	import { shallowEqual } from 'fast-equals'
 
@@ -202,5 +201,6 @@ Note that _Svelte Tweakpane UI_ embeds a functionally identical [fork](https://g
 	{...$$restProps}
 />
 {#if !BROWSER}
-	<ClsPad keysAdd={fillWith('containerVerticalPadding', 2)} theme={$$props.theme} />
+	<!-- The plugin's image area is three units tall -->
+	<ClsPad theme={$$props.theme} unitSize={2} />
 {/if}
