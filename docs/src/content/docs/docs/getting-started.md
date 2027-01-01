@@ -31,7 +31,7 @@ Import and use Tweakpane components in your `.svelte` files:
 
 ### Step 0: Create a new Svelte project
 
-If you're starting completely from scratch and just want to test out the _Svelte Tweakpane UI_ library, you can spin up a SvelteKit project like this — otherwise, [skip to step 1](#step-1-add-svelte-tweakpane-ui-to-your-project).
+If you're starting completely from scratch and just want to test out the _Svelte Tweakpane UI_ library, you can spin up a SvelteKit project like this — otherwise, [skip to step 1](#step-1-add-_svelte-tweakpane-ui_-to-your-project).
 
 Of course you can use _Svelte Tweakpane UI_ anywhere Svelte works, including island frameworks like [Astro](https://astro.build) or [Eleventy](https://is-land.11ty.dev) (albeit with a [caveat or two](/svelte-tweakpane-ui/docs#island-framework-compatibility)).
 
