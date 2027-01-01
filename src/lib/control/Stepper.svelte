@@ -71,6 +71,7 @@
 		}
 	}
 
+	// eslint-disable-next-line ts/no-unsafe-never -- typescript-eslint can't resolve props of imported .svelte components, so $$Props['wide'] reads as never
 	$: ref !== undefined && wide !== undefined && updateWide(wide)
 </script>
 

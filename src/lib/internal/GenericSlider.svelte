@@ -59,8 +59,8 @@
 		 */
 		step?: number
 		/**
-		 * When `true`, expand the width of the control at the expense of the
-		 * numeric input field.
+		 * When `true`, expand the width of the control at the expense of the numeric
+		 * input field.
 		 *
 		 * @default `false`
 		 */

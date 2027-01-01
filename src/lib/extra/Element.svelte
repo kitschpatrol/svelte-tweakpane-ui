@@ -19,9 +19,9 @@
 		 * excess.
 		 *
 		 * If a max height is set, it is used as the component height during SSR. If
-		 * the actual element content is less than the max, you will see CLS. If it
-		 * is not set, the contents are rendered... but keep in mind that style and
-		 * other contextual changes during the client render could result in CLS.
+		 * the actual element content is less than the max, you will see CLS. If it is
+		 * not set, the contents are rendered... but keep in mind that style and other
+		 * contextual changes during the client render could result in CLS.
 		 *
 		 * If undefined, no max height is specified.
 		 *
@@ -29,9 +29,9 @@
 		 */
 		maxHeight?: number
 		/**
-		 * Whether to reset the CSS of the element block to its default values.
-		 * Avoids inheritance of Tweakpane's CSS styles. Note that this uses a
-		 * simple `all: initial;` rule.
+		 * Whether to reset the CSS of the element block to its default values. Avoids
+		 * inheritance of Tweakpane's CSS styles. Note that this uses a simple `all:
+		 * initial;` rule.
 		 *
 		 * @default `true`
 		 */

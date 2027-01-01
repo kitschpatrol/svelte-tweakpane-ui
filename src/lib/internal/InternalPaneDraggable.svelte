@@ -27,30 +27,29 @@
 	// optional but with a default value in the $$Props type
 	type $$Props = Omit<ComponentProps<GenericPane>, 'userCreatedPane'> & {
 		/**
-		 * Horizontal position of the pane relative to the left edge of the window,
-		 * in pixels.
-		 *
-		 * Not to be confused with the `position` prop which defines _how_, not
-		 * _where_, the pane is positioned on the page. (So-named because of its
-		 * similarity to CSS `position` property.)
-		 *
-		 * By default, this position is saved to local storage for persistence
-		 * across page loads.
-		 *
-		 * @default `0`
-		 * @bindable
-		 */
-		x?: number
-		/**
-		 * Vertical position of the pane relative to the top of the window, in
+		 * Horizontal position of the pane relative to the left edge of the window, in
 		 * pixels.
 		 *
 		 * Not to be confused with the `position` prop which defines _how_, not
 		 * _where_, the pane is positioned on the page. (So-named because of its
 		 * similarity to CSS `position` property.)
 		 *
-		 * By default, this position is saved to local storage for persistence
-		 * across page loads.
+		 * By default, this position is saved to local storage for persistence across
+		 * page loads.
+		 *
+		 * @default `0`
+		 * @bindable
+		 */
+		x?: number
+		/**
+		 * Vertical position of the pane relative to the top of the window, in pixels.
+		 *
+		 * Not to be confused with the `position` prop which defines _how_, not
+		 * _where_, the pane is positioned on the page. (So-named because of its
+		 * similarity to CSS `position` property.)
+		 *
+		 * By default, this position is saved to local storage for persistence across
+		 * page loads.
 		 *
 		 * @default `0`
 		 * @bindable
@@ -65,8 +64,8 @@
 		 * Use this prop to set a starting width, or to monitor changes in the the
 		 * pane's width when a user resizes it.
 		 *
-		 * Note that height is not exposed because it is determined dynamically by
-		 * the pane's contents and state of its foldable elements.
+		 * Note that height is not exposed because it is determined dynamically by the
+		 * pane's contents and state of its foldable elements.
 		 *
 		 * By default, the width value is saved to local storage for persistence
 		 * across page loads.
@@ -88,8 +87,8 @@
 		 */
 		maxWidth?: number
 		/**
-		 * Allow the user to resize the width of the pane by dragging the right
-		 * corner of the title bar.
+		 * Allow the user to resize the width of the pane by dragging the right corner
+		 * of the title bar.
 		 *
 		 * @default `true`
 		 */
@@ -113,8 +112,7 @@
 		 */
 		collapseChildrenToFit?: boolean
 		/**
-		 * Store the pane's position and width when the user changes it
-		 * interactively.
+		 * Store the pane's position and width when the user changes it interactively.
 		 *
 		 * Set the `localStoreId` prop if you have multiple draggable panes on the
 		 * same page with `storePositionLocally` set to `true`.
@@ -123,9 +121,8 @@
 		 */
 		storePositionLocally?: boolean
 		/**
-		 * Identifier to be used if multiple `<Pane position="draggable">`
-		 * components with `storePositionLocally` set to true are used on the same
-		 * page.
+		 * Identifier to be used if multiple `<Pane position="draggable">` components
+		 * with `storePositionLocally` set to true are used on the same page.
 		 *
 		 * @default `'1'`
 		 */

@@ -6,7 +6,7 @@
 	let binding2InternalEventCount = 0
 	let binding2ExternalEventCount = 0
 
-	let value: number = 0
+	let value = 0
 </script>
 
 <Stepper

@@ -63,7 +63,7 @@
 		// Watch for theme changes
 		// duplicates some functionality from ThemeWatcher.astro, but lets us keep the theme dropdown
 		astroTheme = document.documentElement.getAttribute(themeDataKey) === 'dark' ? 'dark' : 'light'
-		const observer = new MutationObserver((mutations: MutationRecord[]) => {
+		const observer = new MutationObserver((mutations) => {
 			for (const mutation of mutations) {
 				if (mutation.type === 'attributes' && mutation.attributeName === themeDataKey) {
 					astroTheme =
@@ -120,7 +120,7 @@
 	}
 
 	// Props
-	export let width: number = 360
+	export let width = 360
 
 	// Position in the grid... useful for transition delays
 	// export let i: number = 0;
@@ -138,7 +138,7 @@
 	let time = 0
 	let playing = true
 	let interacting = false
-	let text: string = 'Svelte Tweakpane UI'
+	let text = 'Svelte Tweakpane UI'
 	let themeKey: keyof typeof ThemeUtils.presets = 'standard'
 	let min = 0
 	let max = 1

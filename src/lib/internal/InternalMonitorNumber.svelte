@@ -34,8 +34,8 @@
 		 */
 		max?: number
 		/**
-		 * A function to customize the number's string representation (e.g.
-		 * rounding, etc.).
+		 * A function to customize the number's string representation (e.g. rounding,
+		 * etc.).
 		 *
 		 * If undefined, normal `.toString()` formatting is used.
 		 *

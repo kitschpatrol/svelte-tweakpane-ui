@@ -58,6 +58,7 @@
 	$: options = {
 		amount,
 		view: 'camerawheel',
+		// eslint-disable-next-line ts/no-unsafe-never -- typescript-eslint can't resolve props of imported .svelte components, so $$Props['wide'] reads as never
 		wide,
 	}
 </script>

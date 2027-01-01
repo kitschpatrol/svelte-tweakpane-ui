@@ -31,7 +31,7 @@
 	 *
 	 * @default `false`
 	 */
-	export let disabled: boolean = false
+	export let disabled = false
 
 	/**
 	 * Custom color scheme.
@@ -46,14 +46,14 @@
 
 	/**
 	 * Reference to internal Tweakpane
-	 * [`BladeApi`](https://tweakpane.github.io/docs/api/classes/BladeApi.html)
-	 * for this blade.
+	 * [`BladeApi`](https://tweakpane.github.io/docs/api/classes/BladeApi.html) for
+	 * this blade.
 	 *
 	 * This property is exposed for advanced use cases only, such as when
 	 * implementing convenience components wrapping `<Blade>`'s functionality.
 	 *
-	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane
-	 * UI_ abstractions.
+	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane UI_
+	 * abstractions.
 	 *
 	 * @bindable
 	 * @readonly
@@ -68,8 +68,8 @@
 	 * implementing convenience components wrapping `<Blade>`'s functionality in
 	 * combination with a Tweakpane plugin.
 	 *
-	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane
-	 * UI_ abstractions.
+	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane UI_
+	 * abstractions.
 	 *
 	 * @default `undefined`
 	 */

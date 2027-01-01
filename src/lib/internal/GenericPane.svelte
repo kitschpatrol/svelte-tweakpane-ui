@@ -12,22 +12,21 @@
 	/**
 	 * Text in the pane's title bar.
 	 *
-	 * If `position="inline"`, the default is `undefined` and no title bar is
-	 * shown.
+	 * If `position="inline"`, the default is `undefined` and no title bar is shown.
 	 *
 	 * @default `Tweakpane`
 	 */
 	export let title: string | undefined = undefined
 
 	/**
-	 * Allow users to interactively expand / contract the pane by clicking its
-	 * title bar.
+	 * Allow users to interactively expand / contract the pane by clicking its title
+	 * bar.
 	 *
 	 * Hides the collapse button from the title bar when `false`.
 	 *
 	 * @default `true`
 	 */
-	export let userExpandable: boolean = true
+	export let userExpandable = true
 
 	/**
 	 * Expand or collapse the pane into its title bar.
@@ -35,13 +34,13 @@
 	 * @default `true`
 	 * @bindable
 	 */
-	export let expanded: boolean = true // Special case
+	export let expanded = true // Special case
 
 	/**
 	 * Custom color scheme.
 	 *
-	 * Applies to all child components, but note that setting a different `theme`
-	 * on a child component's prop will **not** override the parent pane's theme.
+	 * Applies to all child components, but note that setting a different `theme` on
+	 * a child component's prop will **not** override the parent pane's theme.
 	 *
 	 * Note that `<Pane position="inline' ...>` squares off rounded corners by
 	 * default to better integrate with surrounding content.
@@ -64,17 +63,17 @@
 	 * Scales the pane's elements by a factor of `scale` to make it easier to see.
 	 *
 	 * Holds the width of the pane constant, so the pane will grow taller as it is
-	 * scaled and will continue to respect position- and size-related props. If
-	 * you need more breathing room, set the `width` property on the pane.
+	 * scaled and will continue to respect position- and size-related props. If you
+	 * need more breathing room, set the `width` property on the pane.
 	 *
-	 * Note that the scaling prop is only available on `<Pane>`, not on
-	 * stand-alone (implicitly wrapped) inline elements.
+	 * Note that the scaling prop is only available on `<Pane>`, not on stand-alone
+	 * (implicitly wrapped) inline elements.
 	 *
 	 * Negative values are ignored.
 	 *
 	 * @default `1`
 	 */
-	export let scale: number = 1
+	export let scale = 1
 
 	// Export let state: BladeState | undefined = undefined;
 
@@ -100,8 +99,8 @@
 	 *
 	 * This property is exposed for advanced use cases only.
 	 *
-	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane
-	 * UI_ abstractions.
+	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane UI_
+	 * abstractions.
 	 *
 	 * Note that the `Pane` type for this property comes from the core Tweakpane
 	 * library. Creating an alias is suggested to avoid confusion with the _Svelte

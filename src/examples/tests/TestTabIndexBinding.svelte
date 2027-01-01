@@ -3,7 +3,7 @@
 	import { Button, Pane, TabGroup, TabPage } from '#lib'
 
 	let mode = 0
-	let tabIndex: number = 1
+	let tabIndex = 1
 
 	function cycleMode() {
 		mode = (mode + 1) % 3

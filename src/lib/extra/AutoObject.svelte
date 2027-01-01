@@ -38,13 +38,13 @@
 	 *
 	 * @default `true`
 	 */
-	export let prettyLabels: boolean = true
+	export let prettyLabels = true
 
 	/**
 	 * Object to create an automatic set of Tweakpane controls for.
 	 *
-	 * Keys will be used as labels, and a (reasonably) appropriate Tweakpane
-	 * control will be used for each value's type.
+	 * Keys will be used as labels, and a (reasonably) appropriate Tweakpane control
+	 * will be used for each value's type.
 	 *
 	 * @bindable
 	 */

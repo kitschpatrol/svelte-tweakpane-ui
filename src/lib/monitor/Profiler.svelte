@@ -50,8 +50,8 @@
 		 * Label suffix for the delta values shown in the control.
 		 *
 		 * Possibly useful if you're using a custom
-		 * `ProfilerBladeDefaultMeasureHandler` and are measuring something other
-		 * than time.
+		 * `ProfilerBladeDefaultMeasureHandler` and are measuring something other than
+		 * time.
 		 *
 		 * @default `'ms'`
 		 */
@@ -63,12 +63,11 @@
 		 */
 		fractionDigits?: number
 		/**
-		 * Milliseconds between updates to the profiler visualization and delta
-		 * label text.
+		 * Milliseconds between updates to the profiler visualization and delta label
+		 * text.
 		 *
 		 * Note that this does not affect the internal sampling rate of the profiler
-		 * itself, which is determined by your calls to the bound `measure`
-		 * function.
+		 * itself, which is determined by your calls to the bound `measure` function.
 		 *
 		 * @default `500`
 		 */
@@ -160,8 +159,7 @@
 	// Seems to be the only way to get event comments to work
 	type $$Events = {
 		/**
-		 * Fires when the overall delta value changes, passing the latest
-		 * measurement.
+		 * Fires when the overall delta value changes, passing the latest measurement.
 		 *
 		 * Note that the values described in the `ProfilerChangeEvent` type are
 		 * available on the `event.detail` parameter.

@@ -35,8 +35,7 @@
 		 * Number of columns to arrange the buttons into.
 		 *
 		 * Setting `columns` without setting `rows` will lock the column count and
-		 * allow the row count to change dynamically based on the number of
-		 * buttons.
+		 * allow the row count to change dynamically based on the number of buttons.
 		 *
 		 * @default `undefined`
 		 */

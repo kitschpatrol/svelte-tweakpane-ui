@@ -46,48 +46,46 @@
 	/**
 	 * Whether the pane has a title bar. Only applies to `root`.
 	 */
-	export let titled: boolean = false
+	export let titled = false
 
 	/**
 	 * Multiples of the theme's `containerUnitSize` in the height of a `spacer`.
 	 */
-	export let unitSize: number = 0
+	export let unitSize = 0
 
 	/**
-	 * Multiples of the theme's `containerUnitSpacing` in the height of a
-	 * `spacer`.
+	 * Multiples of the theme's `containerUnitSpacing` in the height of a `spacer`.
 	 */
-	export let unitSpacing: number = 0
+	export let unitSpacing = 0
 
 	/**
 	 * Multiples of the theme's `containerVerticalPadding` in the height of a
 	 * `spacer`.
 	 */
-	export let verticalPadding: number = 0
+	export let verticalPadding = 0
 
 	/**
 	 * Multiples of the theme's `bladeValueWidth` in the height of a `spacer`, for
 	 * controls that are as tall as their value column is wide. A theme may give
 	 * that width as a percentage of the blade's width.
 	 */
-	export let valueWidth: number = 0
+	export let valueWidth = 0
 
 	/**
 	 * Multiples of the blade's width inside the pane's horizontal padding in the
-	 * height of a `spacer`, for controls without a label, whose value column
-	 * spans the blade.
+	 * height of a `spacer`, for controls without a label, whose value column spans
+	 * the blade.
 	 */
-	export let bladeWidth: number = 0
+	export let bladeWidth = 0
 
 	/**
 	 * Pixels in the height of a `spacer`.
 	 */
-	export let pixels: number = 0
+	export let pixels = 0
 
 	type $$Slots = {
 		/**
-		 * The placeholders nested inside a `root`, `container`, `tab`, or
-		 * `content`.
+		 * The placeholders nested inside a `root`, `container`, `tab`, or `content`.
 		 */
 		default: {}
 	}

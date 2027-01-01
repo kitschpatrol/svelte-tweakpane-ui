@@ -33,7 +33,7 @@ jobs:
 
       - name: Release Notes
         id: release-notes
-        uses: kitschpatrol/github-action-release-changelog@e28d84e79b74ee3d1745010c69aafc0f07864ce5 # v3.0.0
+        uses: kitschpatrol/github-action-release-changelog@29ffb12bf4faa6ecf33cf1e5524e4fd4a76fe9b8 # v3.0.1
 
       - name: Release
         id: release

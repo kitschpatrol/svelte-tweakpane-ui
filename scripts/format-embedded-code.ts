@@ -9,7 +9,7 @@ async function formatEmbeddedCodeInFile(file: string): Promise<number> {
 		let formattedData = ''
 		let lastIndex = 0
 		const regex = /(```.*\n)([\s\S]*?)(\n```)/gv
-		// eslint-disable-next-line ts/no-restricted-types
+		// eslint-disable-next-line unicorn/no-null -- RegExp.exec returns null
 		let match: null | RegExpExecArray
 
 		while ((match = regex.exec(data)) !== null) {

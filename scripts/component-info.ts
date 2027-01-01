@@ -188,7 +188,7 @@ function getClassDefinition(sourceFile: ts.SourceFile): ts.Node | undefined {
 function mapPropertiesOfType(typeChecker: ts.TypeChecker, type: ts.Type) {
 	return type
 		.getProperties()
-		.map((property: ts.Symbol) => {
+		.map((property) => {
 			// Type would still be correct when there're multiple declarations
 			const declaration = property.valueDeclaration ?? property.declarations?.[0]
 			if (!declaration) {

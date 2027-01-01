@@ -98,9 +98,9 @@
 	}
 
 	// Props
-	export let x: number = 0
-	export let y: number = 0
-	export let width: number = 360
+	export let x = 0
+	export let y = 0
+	export let width = 360
 
 	// Constants
 	const themes = Object.keys(ThemeUtils.presets)
@@ -115,7 +115,7 @@
 	let time = 0
 	let playing = true
 	let interacting = false
-	let text: string = 'Svelte Tweakpane UI'
+	let text = 'Svelte Tweakpane UI'
 	let themeKey: keyof typeof ThemeUtils.presets = 'standard'
 	let min = 0
 	let max = 1

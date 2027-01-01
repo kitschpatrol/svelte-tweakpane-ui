@@ -1,5 +1,4 @@
 /* eslint-disable unicorn/no-null */
-/* eslint-disable ts/no-restricted-types */
 
 import type { AstroIntegration } from 'astro'
 import { execFile } from 'node:child_process'

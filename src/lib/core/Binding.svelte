@@ -47,7 +47,7 @@
 	 *
 	 * @default `false`
 	 */
-	export let disabled: boolean = false
+	export let disabled = false
 
 	/**
 	 * Text displayed next to control.
@@ -66,8 +66,8 @@
 	 * `object`.
 	 *
 	 * This is intended internal use, when implementing convenience components
-	 * wrapping Binding's functionality. Options of interest are instead exposed
-	 * as top-level props in _Svelte Tweakpane UI_.
+	 * wrapping Binding's functionality. Options of interest are instead exposed as
+	 * top-level props in _Svelte Tweakpane UI_.
 	 *
 	 * @default `undefined`
 	 */
@@ -92,8 +92,8 @@
 	 * This property is exposed for advanced use cases only, such as when
 	 * implementing convenience components wrapping `<Binding>`'s functionality.
 	 *
-	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane
-	 * UI_ abstractions.
+	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane UI_
+	 * abstractions.
 	 *
 	 * @bindable
 	 * @readonly
@@ -108,8 +108,8 @@
 	 * implementing convenience components wrapping `<Binding>`'s functionality in
 	 * combination with a Tweakpane plugin.
 	 *
-	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane
-	 * UI_ abstractions.
+	 * Direct manipulation of Tweakpane's internals can break _Svelte Tweakpane UI_
+	 * abstractions.
 	 *
 	 * @default `undefined`
 	 */

@@ -31,7 +31,7 @@ jobs:
         run: pnpm ci
 
       - name: Run ksc-update
-        uses: kitschpatrol/github-action-skill-to-pr@09b41ff726b46dabd0ff8802c0de6442e7705486 # v1.3.1
+        uses: kitschpatrol/github-action-skill-to-pr@833387120ae1d6bf097ef6632d27d29cd8b17c37 # v1.3.2
         with:
           skill: ksc-update
           title: Update dependencies.

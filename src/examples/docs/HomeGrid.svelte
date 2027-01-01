@@ -14,18 +14,18 @@
 	})
 
 	// Tweakpane
-	let paneWidth: number = 290
+	let paneWidth = 290
 
 	// Grid
-	let paneCount: number = 0
-	let gridSpacingX: number = 709
-	let gridSpacingY: number = 785
-	let scale: number = 1.5
+	let paneCount = 0
+	let gridSpacingX = 709
+	let gridSpacingY = 785
+	let scale = 1.5
 	let rotation: [number, number, number] = [0.7, 0, 0.75]
 	let rotationExtrinsic: [number, number, number] = [-0.5, -0.16, 0]
-	let overdrawX: number = 1370
-	let overdrawY: number = 1640
-	let includeCenters: boolean = true
+	let overdrawX = 1370
+	let overdrawY = 1640
+	let includeCenters = true
 	let backgroundA = '#FF00FFFF'
 	let backgroundB = '#ffa500FF'
 </script>

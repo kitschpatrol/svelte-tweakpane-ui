@@ -49,7 +49,7 @@
 		waveData = waveData.map((v) => Math.max(0, Math.min(10, v + (Math.random() * 2 - 1) * 0.5)))
 	}, 10)
 
-	let selection: number = 1
+	let selection = 1
 	const options: ListOptions<number> = { a: 1, b: 2, c: 3 }
 
 	let booleanToMonitor = false

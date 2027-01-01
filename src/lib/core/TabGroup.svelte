@@ -13,7 +13,7 @@
 	 *
 	 * @default `false`
 	 */
-	export let disabled: boolean = false
+	export let disabled = false
 
 	/**
 	 * Active page index.
@@ -24,7 +24,7 @@
 	 * @default `0`
 	 * @bindable
 	 */
-	export let selectedIndex: number = 0
+	export let selectedIndex = 0
 
 	/**
 	 * Custom color scheme.

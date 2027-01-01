@@ -18,9 +18,8 @@
 		/**
 		 * Whether to provide live updates to the bound `value` on every keystroke.
 		 *
-		 * To match expectations around reactive components, the default here
-		 * diverges from the vanilla JS Tweakpane behavior, which only updates on
-		 * blur.
+		 * To match expectations around reactive components, the default here diverges
+		 * from the vanilla JS Tweakpane behavior, which only updates on blur.
 		 *
 		 * @default `true`
 		 */

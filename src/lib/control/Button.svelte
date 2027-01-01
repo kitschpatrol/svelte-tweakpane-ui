@@ -1,5 +1,4 @@
 <script context="module" lang="ts">
-	// eslint-disable-next-line ts/no-restricted-types
 	export type ButtonClickEvent = CustomEvent<null>
 </script>
 
@@ -23,7 +22,7 @@
 	 *
 	 * @default `'Button'`
 	 */
-	export let title: string = 'Button'
+	export let title = 'Button'
 
 	/**
 	 * Text displayed next to the button.
@@ -37,14 +36,13 @@
 	 *
 	 * @default `false`
 	 */
-	export let disabled: boolean = false
+	export let disabled = false
 
 	/**
 	 * Custom color scheme.
 	 *
-	 * Inherits default Tweakpane theme equivalent to
-	 * `ThemeUtils.presets.standard`, or the theme set with
-	 * `setGlobalDefaultTheme()`.)
+	 * Inherits default Tweakpane theme equivalent to `ThemeUtils.presets.standard`,
+	 * or the theme set with `setGlobalDefaultTheme()`.)
 	 *
 	 * @default `undefined`
 	 */

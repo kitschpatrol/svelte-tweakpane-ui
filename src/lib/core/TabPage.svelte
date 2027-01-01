@@ -15,14 +15,14 @@
 	 *
 	 * @default `'Tab Page'`
 	 */
-	export let title: string = 'Tab Page'
+	export let title = 'Tab Page'
 
 	/**
 	 * Prevent interactivity and gray out the control.
 	 *
 	 * @default `false`
 	 */
-	export let disabled: boolean = false
+	export let disabled = false
 
 	/**
 	 * Sets the page is the active tab.
@@ -32,7 +32,7 @@
 	 * @default `false`
 	 * @bindable
 	 */
-	export let selected: boolean = false
+	export let selected = false
 
 	/**
 	 * Custom color scheme.

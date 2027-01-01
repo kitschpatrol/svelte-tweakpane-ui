@@ -36,8 +36,8 @@
 		/**
 		 * The rotation value to control.
 		 *
-		 * Tuple values are a convenience added by _Svelte Tweakpane UI_, and are
-		 * not part of the original TweakpaneRotationPlugin API.
+		 * Tuple values are a convenience added by _Svelte Tweakpane UI_, and are not
+		 * part of the original TweakpaneRotationPlugin API.
 		 *
 		 * See the `order` prop to specify the sequence in which rotations are
 		 * applied.
@@ -76,8 +76,8 @@
 		 * Order of in which rotations are applied.
 		 *
 		 * Note that this is extrinsic rotations (used by Blender, Maya, and Unity).
-		 * Three.js uses intrinsic rotations, so you have to reverse the order if
-		 * you want to match Three.js' behavior.
+		 * Three.js uses intrinsic rotations, so you have to reverse the order if you
+		 * want to match Three.js' behavior.
 		 *
 		 * @default `'XYZ'`
 		 */

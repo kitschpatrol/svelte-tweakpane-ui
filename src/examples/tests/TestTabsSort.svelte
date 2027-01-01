@@ -2,7 +2,7 @@
 	// https://github.com/kitschpatrol/svelte-tweakpane-ui/issues/31
 	import { Button, Pane, TabGroup, TabPage } from '#lib'
 
-	let tabIndex: number = 0
+	let tabIndex = 0
 	let tabPages = ['A', 'B', 'C', 'D']
 
 	function sortTabs() {

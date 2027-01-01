@@ -2,7 +2,7 @@
 	import { List, type ListOptions } from '#lib'
 
 	const options: ListOptions<number> = { a: 1, b: 2, c: 3 }
-	let selection: number = 1
+	let selection = 1
 
 	let binding1InternalEventCount = 0
 	let binding1ExternalEventCount = 0

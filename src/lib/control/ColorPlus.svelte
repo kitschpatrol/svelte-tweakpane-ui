@@ -45,8 +45,8 @@
 	type PropsForType<U> = (U extends ColorPlusValueNumber
 		? {
 				/**
-				 * Treat the number as carrying an alpha component in its lowest byte
-				 * (e.g. `0xff00667f`).
+				 * Treat the number as carrying an alpha component in its lowest byte (e.g.
+				 * `0xff00667f`).
 				 *
 				 * @default `false`
 				 */
@@ -56,9 +56,9 @@
 		(U extends ColorPlusValueObject | ColorPlusValueTuple
 			? {
 					/**
-					 * Whether coordinate channels are floats from 0.0 to 1.0, or integers
-					 * in their native ranges (0 to 255 for RGB, 0 to 360 for hue, and so
-					 * on). Alpha channels always use the 0.0 to 1.0 range.
+					 * Whether coordinate channels are floats from 0.0 to 1.0, or integers in
+					 * their native ranges (0 to 255 for RGB, 0 to 360 for hue, and so on). Alpha
+					 * channels always use the 0.0 to 1.0 range.
 					 *
 					 * @default `'int'`
 					 */
@@ -83,12 +83,12 @@
 		 */
 		constrain?: ColorPlusOptions['constrain']
 		/**
-		 * Whether a valid color entered in the picker's text field is converted
-		 * back to the bound value's original format.
+		 * Whether a valid color entered in the picker's text field is converted back
+		 * to the bound value's original format.
 		 *
 		 * Set to `false` to let a typed value switch the binding's format to match
-		 * what was typed, provided the new format has the same value type and
-		 * shape. _(Experimental!)_
+		 * what was typed, provided the new format has the same value type and shape.
+		 * _(Experimental!)_
 		 *
 		 * @default `true`
 		 */
@@ -106,8 +106,8 @@
 		 * Which configured gamut boundaries are stroked over the picker plane.
 		 *
 		 * `'inner'` draws the narrower gamuts' lines, `'outer'` draws the widest
-		 * gamut's line (otherwise redundant with the drawn plane's own edge),
-		 * `'all'` draws both, and `'none'` hides every line.
+		 * gamut's line (otherwise redundant with the drawn plane's own edge), `'all'`
+		 * draws both, and `'none'` hides every line.
 		 *
 		 * @default `'inner'`
 		 */
@@ -134,12 +134,11 @@
 		/**
 		 * How the picker plane projects the gamut volume onto its rectangle.
 		 *
-		 * `'okhsv'` uses an OKHSV saturation / value projection on lightness ×
-		 * chroma layouts (the most similar to Tweakpane's built-in palette),
-		 * falling back to `'stretch'` behavior on other layouts. `'perceptual'`
-		 * keeps absolute OKLCH spacing, so the gamut sits as an irregular region
-		 * within the plane. `'stretch'` fills the plane with the widest gamut, row
-		 * by row.
+		 * `'okhsv'` uses an OKHSV saturation / value projection on lightness × chroma
+		 * layouts (the most similar to Tweakpane's built-in palette), falling back to
+		 * `'stretch'` behavior on other layouts. `'perceptual'` keeps absolute OKLCH
+		 * spacing, so the gamut sits as an irregular region within the plane.
+		 * `'stretch'` fills the plane with the widest gamut, row by row.
 		 *
 		 * @default `'okhsv'`
 		 */
@@ -148,11 +147,11 @@
 		 * How the swatch preview's fallback triangle forces an out-of-gamut color
 		 * into sRGB.
 		 *
-		 * `'clip'` clamps each channel to its range, matching what the browser
-		 * paints on screen. `'css'` applies the [CSS Color 4 gamut-mapping
+		 * `'clip'` clamps each channel to its range, matching what the browser paints
+		 * on screen. `'css'` applies the [CSS Color 4 gamut-mapping
 		 * algorithm](https://www.w3.org/TR/css-color-4/#gamut-mapping) (chroma
-		 * reduction at constant lightness and hue), which can disagree with
-		 * on-screen rendering.
+		 * reduction at constant lightness and hue), which can disagree with on-screen
+		 * rendering.
 		 *
 		 * Only affects the swatch preview, never the color value itself.
 		 *
@@ -160,8 +159,8 @@
 		 */
 		swatchFallback?: ColorPlusSwatchFallback
 		/**
-		 * Show the color model drop-down and per-channel text inputs below the
-		 * picker palette.
+		 * Show the color model drop-down and per-channel text inputs below the picker
+		 * palette.
 		 *
 		 * Set to `false` to hide them for a more compact, pointer-only picker. (The
 		 * alpha slider's text input, if present, is unaffected.)

@@ -39,8 +39,8 @@
 	type PropsForType<U> = (U extends ColorValueNumber
 		? {
 				/**
-				 * Whether to treat a `number` value as carrying an alpha component in
-				 * its lowest byte (e.g. `0xff00667f`).
+				 * Whether to treat a `number` value as carrying an alpha component in its
+				 * lowest byte (e.g. `0xff00667f`).
 				 *
 				 * @default `false`
 				 */
@@ -50,8 +50,8 @@
 		(U extends ColorValueObjectOrTuple
 			? {
 					/**
-					 * Whether to treat `object` or `tuple` values as floats from 0.0 to
-					 * 1.0, or integers from 0 to 255.
+					 * Whether to treat `object` or `tuple` values as floats from 0.0 to 1.0, or
+					 * integers from 0 to 255.
 					 *
 					 * @default `'int'`
 					 */
@@ -67,12 +67,11 @@
 			/**
 			 * A color value to control.
 			 *
-			 * Use either a color-like string (e.g. #ff00ff), a number (e.g.
-			 * 0xff00ff), an object with `r`, `b`, `g`, and optional `a` keys, or a
-			 * tuple.
+			 * Use either a color-like string (e.g. #ff00ff), a number (e.g. 0xff00ff), an
+			 * object with `r`, `b`, `g`, and optional `a` keys, or a tuple.
 			 *
-			 * The type of this value will determine the availability of the `alpha`
-			 * and `type` props.
+			 * The type of this value will determine the availability of the `alpha` and
+			 * `type` props.
 			 *
 			 * @bindable
 			 */

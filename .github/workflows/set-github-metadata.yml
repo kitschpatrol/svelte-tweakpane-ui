@@ -19,6 +19,6 @@ jobs:
           persist-credentials: false
 
       - name: Sync Package info to GitHub
-        uses: kitschpatrol/github-action-repo-sync@373d77b3910363fbecf6c1ffdd6accba974ed795 # v5.0.8
+        uses: kitschpatrol/github-action-repo-sync@d829c85ee2ee713632d346fbe23ef6be7bf56d2b # v5.0.9
         with:
           TOKEN: ${{ secrets.PERSONAL_ACCESS_TOKEN }}

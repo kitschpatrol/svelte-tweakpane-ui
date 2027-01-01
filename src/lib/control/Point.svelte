@@ -63,8 +63,8 @@
 				/**
 				 * Input parameters specific to the Y dimension.
 				 *
-				 * For 2D point values, the object also includes the `inverted` key,
-				 * which inverts the Y axis.
+				 * For 2D point values, the object also includes the `inverted` key, which
+				 * inverts the Y axis.
 				 *
 				 * Renamed from `y` in Tweakpane API to clarify that it is an object of
 				 * options, not a value.
@@ -79,8 +79,8 @@
 					/**
 					 * Input parameters specific to the Z dimension.
 					 *
-					 * Renamed from `z` in Tweakpane API to clarify that it is an object
-					 * of options, not a value.
+					 * Renamed from `z` in Tweakpane API to clarify that it is an object of
+					 * options, not a value.
 					 *
 					 * @default `undefined`
 					 */
@@ -92,8 +92,8 @@
 					/**
 					 * Input parameters specific to the W dimension.
 					 *
-					 * Renamed from `w` in Tweakpane API to clarify that it is an object
-					 * of options, not a value.
+					 * Renamed from `w` in Tweakpane API to clarify that it is an object of
+					 * options, not a value.
 					 *
 					 * @default `undefined`
 					 */
@@ -119,8 +119,8 @@
 			/**
 			 * A 2D, 3D, or 4D point object to control.
 			 *
-			 * Takes a tuple with a `number` value for each dimension, or an object
-			 * with at least `x` and `y` values, and optionally `z` and `w` values for
+			 * Takes a tuple with a `number` value for each dimension, or an object with
+			 * at least `x` and `y` values, and optionally `z` and `w` values for
 			 * additional dimensions.
 			 *
 			 * The type of this value will determine the availability of axis-specific
@@ -155,8 +155,8 @@
 			 */
 			format?: (value: number) => string
 			/**
-			 * The unit scale for key-based input for all dimensions (e.g. the up and
-			 * down arrow keys).
+			 * The unit scale for key-based input for all dimensions (e.g. the up and down
+			 * arrow keys).
 			 *
 			 * Will be overridden by `stepValue` if defined.
 			 *

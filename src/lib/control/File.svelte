@@ -14,7 +14,6 @@
 	import { BROWSER } from 'esm-env'
 	import { shallowEqual } from 'fast-equals'
 
-	// eslint-disable-next-line ts/no-restricted-types
 	type FileValueInternal = globalThis.File | null | string
 
 	type $$Props = Omit<

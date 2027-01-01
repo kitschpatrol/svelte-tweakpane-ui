@@ -8,17 +8,17 @@
 	/*
 	 * Horizontal space between grid points, in pixels
 	 */
-	export let gridSpacingX: number = 100
+	export let gridSpacingX = 100
 
 	/*
 	 * Vertical space between grid points, in pixels
 	 */
-	export let gridSpacingY: number = 100
+	export let gridSpacingY = 100
 
 	/*
 	 * Scale to apply to each grid item
 	 */
-	export let scale: number = 1
+	export let scale = 1
 
 	/*
 	 * Rotate individual grid items
@@ -33,17 +33,17 @@
 	/*
 	 * Extra width to draw into beyond the wrapper, in pixels
 	 */
-	export let overdrawX: number = 0
+	export let overdrawX = 0
 
 	/*
 	 * Extra height to draw into beyond the wrapper, in pixels
 	 */
-	export let overdrawY: number = 0
+	export let overdrawY = 0
 
 	/*
 	 * Extra grid points at the center of each cell
 	 */
-	export let includeCenters: boolean = true
+	export let includeCenters = true
 
 	/*
 	 * Show background

@@ -1,7 +1,7 @@
 <script lang="ts">
 	import { Checkbox, type ValueChangeEvent } from '#lib'
 
-	let value: boolean = false
+	let value = false
 
 	let binding1InternalEventCount = 0
 	let binding1ExternalEventCount = 0

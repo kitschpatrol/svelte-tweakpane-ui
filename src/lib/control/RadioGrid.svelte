@@ -42,8 +42,8 @@
 		 * state.
 		 *
 		 * Allows spanning exclusive selection state across multiple independent
-		 * `<RadioGrid>` components, but should remain `undefined` for most use
-		 * cases to keep exclusivity scoped to a single `<RadioGrid>`.
+		 * `<RadioGrid>` components, but should remain `undefined` for most use cases
+		 * to keep exclusivity scoped to a single `<RadioGrid>`.
 		 *
 		 * If undefined, uses a dynamically generated globally unique id internally.
 		 *
@@ -69,8 +69,8 @@
 		 */
 		suffix?: string
 		/**
-		 * Array of `number`, `string` or `boolean` values, each of which will
-		 * become a button in the radio grid.
+		 * Array of `number`, `string` or `boolean` values, each of which will become
+		 * a button in the radio grid.
 		 */
 		values: T[]
 	}

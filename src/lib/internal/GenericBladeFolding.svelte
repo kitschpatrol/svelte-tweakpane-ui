@@ -29,8 +29,8 @@
 		 */
 		picker?: 'inline' | 'popup'
 		/**
-		 * Allow users to interactively expand / contract the value picker by
-		 * clicking its icon.
+		 * Allow users to interactively expand / contract the value picker by clicking
+		 * its icon.
 		 *
 		 * Most useful when `picker` is `inline`.
 		 *

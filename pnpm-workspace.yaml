@@ -3,33 +3,30 @@ allowBuilds:
   esbuild: true
   workerd: true
 minimumReleaseAgeExclude:
-  - '@kitschpatrol/chagent@0.9.0'
-  - '@kitschpatrol/tweakpane-plugin-camerakit@0.3.1-fork.3'
-  - '@kitschpatrol/tweakpane-plugin-essentials@0.2.2-fork.3'
-  - '@kitschpatrol/tweakpane-plugin-file-import@1.2.0-fork.4'
-  - '@kitschpatrol/tweakpane-plugin-image@2.0.1-fork.4'
-  - '@kitschpatrol/tweakpane-plugin-inputs@1.0.4-fork.3'
-  - '@kitschpatrol/tweakpane-plugin-profiler@0.4.2-fork.3'
-  - '@kitschpatrol/tweakpane-plugin-rotation@0.2.1-fork.3'
-  - '@kitschpatrol/tweakpane-plugin-textarea@2.0.1-fork.3'
-  - '@kitschpatrol/tweakpane-plugin-waveform@1.0.4-fork.3'
-  - poptab@1.2.4
-  - tweakpane-plugin-color-plus@0.7.3
+  - astro-html-kit@0.7.0
 overrides:
+  # Starlight 0.43 still provides @astrojs/markdown-satteri ^0.4 to @astrojs/mdx 8.2, which peers ^0.5.0.
+  # Remove once Starlight depends on ^0.5.0.
+  # https://github.com/withastro/starlight/issues/4487
+  # https://github.com/withastro/starlight/pull/4577
+  '@astrojs/mdx@8>@astrojs/markdown-satteri:peer': ^0.4.10 || ^0.5.0
+  # These callers use glob's promise API. Remove each override when the caller upgrades from glob 10.
+  '@npmcli/map-workspaces@3>glob@10': ^15.0.0
+  '@npmcli/package-json@5>glob@10': ^15.0.0
   # Svelte Kit 2 declares cookie ^0.6.0 (GHSA-pxg6-pf52-xh8x); 1.1.x keeps the parse/serialize aliases Kit 2 imports
   '@sveltejs/kit@2>cookie': ~1.1.1
+  # Remove once the installed version declares ESLint 10 support.
+  # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/issues/1075
+  # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081
+  eslint-plugin-jsx-a11y@6>eslint:peer: ^10.0.0
+  # unified-engine 11 uses hasMagic() and the promise returned by glob(). Remove when v11 leaves the tree.
+  'unified-engine@11>glob@10': ^15.0.0
   # Vite 5 declares esbuild ^0.21.3 (GHSA-67mh-4wv8-2f99); esbuild 0.27.7+ fails Vite 5 builds
   # with "Transforming destructuring to the configured target environment is not supported yet"
   'vite@5>esbuild': 0.27.5
 packages:
   - .
   - docs
-peerDependencyRules:
-  allowedVersions:
-    # Remove once the installed version declares ESLint 10 support.
-    # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/issues/1075
-    # https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/pull/1081
-    eslint-plugin-jsx-a11y@6>eslint: ^10.0.0
 permissions:
   '@kitschpatrol/shared-config':
     skills: true

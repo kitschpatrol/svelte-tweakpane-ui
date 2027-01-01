@@ -5,8 +5,8 @@
 
 	type $$Props = Omit<ComponentProps<GenericPane>, 'userCreatedPane'> & {
 		/**
-		 * Horizontal position of the pane relative to the left edge of the window,
-		 * in pixels.
+		 * Horizontal position of the pane relative to the left edge of the window, in
+		 * pixels.
 		 *
 		 * Not to be confused with the `position` prop which defines _how_, not
 		 * _where_, the pane is positioned on the page. (So-named because of its
@@ -18,8 +18,7 @@
 		 */
 		x?: number
 		/**
-		 * Vertical position of the pane relative to the top of the window, in
-		 * pixels.
+		 * Vertical position of the pane relative to the top of the window, in pixels.
 		 *
 		 * Not to be confused with the `position` prop which defines _how_, not
 		 * _where_, the pane is positioned on the page. (So-named because of its

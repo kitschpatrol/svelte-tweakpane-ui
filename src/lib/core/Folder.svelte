@@ -17,14 +17,14 @@
 	 *
 	 * @default `'Folder'`
 	 */
-	export let title: string = 'Folder'
+	export let title = 'Folder'
 
 	/**
 	 * Prevent interactivity and gray out the control.
 	 *
 	 * @default `false`
 	 */
-	export let disabled: boolean = false
+	export let disabled = false
 
 	/**
 	 * Expand or collapse folder.
@@ -34,7 +34,7 @@
 	 * @default `true`
 	 * @bindable
 	 */
-	export let expanded: boolean = true
+	export let expanded = true
 
 	/**
 	 * Allow the user to be collapse and expand the folder by clicking its title
@@ -42,7 +42,7 @@
 	 *
 	 * @default `true`
 	 */
-	export let userExpandable: boolean = true
+	export let userExpandable = true
 
 	/**
 	 * Custom color scheme.

@@ -27,8 +27,8 @@
 		 * The number of vertical tick marks between each `value` label on the ring.
 		 *
 		 * For example, if `pixels` is `100`, `value` is `10, and `ticks`is`10`, you
-		 * will have a vertical tick mark every 10 pixels, and a value label every
-		 * 100 pixels.
+		 * will have a vertical tick mark every 10 pixels, and a value label every 100
+		 * pixels.
 		 */
 		ticks: number
 	}
@@ -97,6 +97,7 @@
 		series,
 		unit,
 		view: 'cameraring',
+		// eslint-disable-next-line ts/no-unsafe-never -- typescript-eslint can't resolve props of imported .svelte components, so $$Props['wide'] reads as never
 		wide,
 	}
 </script>
